@@ -5,15 +5,15 @@
     "zod": "^4.6.5"
   },
   "devDependencies": {
-    "@types/node": "26.6.3",
-    "eslint": "^10.11.0",
+    "@types/node": "26.6.11",
+    "eslint": "^10.16.0",
     "openapi-typescript": "7.13.0",
-    "prettier": "^3.9.9",
-    "tsdown": "^0.23.0",
+    "prettier": "^3.10.1",
+    "tsdown": "^0.23.7",
     "tsx": "4.23.15",
     "typescript": "6.0.3",
     "yaml": "2.9.1",
-    "zod-openapi": "6.0.2"
+    "zod-openapi": "6.0.3"
   },
   "exports": {
     "./performance/api": "./dist/performance/api.mjs",
