@@ -32,7 +32,7 @@ jobs:
       - name: Create Release Pull Request or Publish to npm
         id: changesets
         # v2 is the action's development branch, so pin a release
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           # This expects you to have a script called release which does a build for your packages and calls changeset publish
           publish-script: pnpm release-packages
